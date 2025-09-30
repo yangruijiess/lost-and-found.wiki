@@ -1,1 +1,1 @@
-# ## ### [text](url)Welcome to the lost-and-found wiki!
+Welcome to the lost-and-found wiki!
